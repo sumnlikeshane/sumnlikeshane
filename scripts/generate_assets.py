@@ -27,16 +27,10 @@ BRANDS = {
 
 
 def hero(theme, mobile=False):
-    w, h = (420, 96) if mobile else (840, 76)
-    s = SVG(w, h, theme, 'Shane Joseph', 'another tale for the next dreamer...')
+    w, h = (420, 60) if mobile else (840, 64)
+    s = SVG(w, h, theme, 'Shane Joseph')
     s.rect(0, 0, w, h, 'bg', 0)
-    s.text(0, 45, 'Shane Joseph', 36 if mobile else 40, weight=600)
-    s.parts.append('<g font-style="italic">')
-    if mobile:
-        s.text(0, 77, '“another tale for the next dreamer...”', 18, 'fg', 500)
-    else:
-        s.text(840, 43, '“another tale for the next dreamer...”', 19, 'fg', 500, 'end')
-    s.parts.append('</g>')
+    s.text(0, 42, 'Shane Joseph', 29 if mobile else 32, weight=600)
     return s
 
 

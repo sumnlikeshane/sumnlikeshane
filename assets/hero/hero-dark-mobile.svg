@@ -1,9 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="96" viewBox="0 0 420 96" role="img" aria-labelledby="title desc">
-<title id="title">Shane Joseph</title><desc id="desc">another tale for the next dreamer...</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="60" viewBox="0 0 420 60" role="img" aria-labelledby="title desc">
+<title id="title">Shane Joseph</title><desc id="desc">Shane Joseph</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
-<rect x="0" y="0" width="420" height="96" rx="0" fill="#0D1117"/>
-<text x="0" y="45" font-size="36" fill="#E6EDF3" font-weight="600" text-anchor="start">Shane Joseph</text>
-<g font-style="italic">
-<text x="0" y="77" font-size="18" fill="#E6EDF3" font-weight="500" text-anchor="start">“another tale for the next dreamer...”</text>
-</g>
+<rect x="0" y="0" width="420" height="60" rx="0" fill="#0D1117"/>
+<text x="0" y="42" font-size="29" fill="#E6EDF3" font-weight="600" text-anchor="start">Shane Joseph</text>
 </g></svg>

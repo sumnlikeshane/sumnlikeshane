@@ -24,6 +24,8 @@ h1,h2,h3 { line-height:1.25; margin-top:24px; margin-bottom:16px; }
 h2 { padding-bottom:.3em; border-bottom:1px solid var(--border); font-size:1.5em; }
 h3 { font-size:1.25em; }
 sub { font-size:85%; }
+blockquote { margin:0 0 16px; padding:0 1em; color:var(--muted); border-left:.25em solid var(--border); }
+blockquote p { margin:0; }
 table { display:block; width:max-content; max-width:100%; overflow:auto; border-spacing:0; border-collapse:collapse; margin-bottom:16px; }
 th,td { padding:6px 13px; border:1px solid var(--border); }
 th { font-weight:600; } tr:nth-child(2n) { background:var(--soft); }
