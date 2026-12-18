@@ -1,0 +1,315 @@
+{
+  "login": "sumnlikeshane",
+  "name": "Shane Joseph",
+  "projects": [
+    {
+      "slug": "heurisko",
+      "name": "Heurisko",
+      "category": "DEVELOPER TOOLS",
+      "purpose": "Inspect published packages. Keep the evidence.",
+      "description": "Evidence-first comparison of published npm packages and claimed source revisions.",
+      "capabilities": [
+        "Restricted static analysis",
+        "Content-addressed evidence",
+        "CLI, terminal and browser"
+      ],
+      "stack": "TypeScript · Node.js · Python · Docker",
+      "repository": "https://github.com/sumnlikeshane/Heurisko",
+      "demo": "https://heurisko.onrender.com/",
+      "demo_available": false,
+      "demo_label": "Read-only report explorer",
+      "screenshot_source": "https://github.com/sumnlikeshane/Heurisko/blob/main/examples/web-overhaul/current/overview-final-safari.png",
+      "screenshot_blob": "2a9f389d3de973b83c67bbade7d93abbf1c48699",
+      "screenshot_alt": "Actual Heurisko report overview from the public repository: artifact identity, source correspondence and incomplete analysis are separate outcomes. Captured in the local app; the hosted explorer is read-only."
+    },
+    {
+      "slug": "ardor-lite",
+      "name": "Ardor Lite",
+      "category": "RESEARCH SOFTWARE",
+      "purpose": "Follow a research claim back to its evidence.",
+      "description": "A static publication connecting six Indian-equity investigations to experiments and recorded decisions.",
+      "capabilities": [
+        "Linked claims and evidence",
+        "Reproducible static builds",
+        "Synthetic teaching models"
+      ],
+      "stack": "Astro · TypeScript · Python · Pagefind",
+      "repository": "https://github.com/sumnlikeshane/ArdorLite",
+      "demo": "https://ardorlite.onrender.com/",
+      "demo_label": "Research publication",
+      "screenshot_source": "https://github.com/sumnlikeshane/ArdorLite/blob/main/docs/images/readme/home.png",
+      "screenshot_blob": "b61b63e2380c053c850abaabf29f0a48493651a6",
+      "screenshot_alt": "Actual Ardor Lite publication home page. Research outcomes are bounded; no certified or live strategy is claimed."
+    },
+    {
+      "slug": "locallens",
+      "name": "LocalLens",
+      "category": "APPLICATION ENGINEERING",
+      "purpose": "Connect local businesses with creative talent.",
+      "description": "A two-sided marketplace frontend for discovering gigs, applying and collaborating on content projects.",
+      "capabilities": [
+        "Role-based onboarding",
+        "Gig discovery and applications",
+        "Collaboration workbench"
+      ],
+      "stack": "React · TypeScript · Vite · Tailwind CSS",
+      "repository": "https://github.com/sumnlikeshane/LocalLens",
+      "demo": "https://locallensdev.netlify.app/",
+      "demo_label": "Frontend demo",
+      "screenshot_source": "https://github.com/sumnlikeshane/LocalLens/blob/main/public/Readme1.png",
+      "screenshot_blob": "fe41dc93d4dac0a25409fe74190760453bcf12c0",
+      "screenshot_alt": "Actual LocalLens gig-discovery interface from the project's public README, showing example listings. The frontend remains in development."
+    }
+  ],
+  "upstream": [
+    {
+      "repo": "unocss/unocss",
+      "number": 5444,
+      "kind": "pull",
+      "label": "UnoCSS",
+      "headline": "Preserve breakpoint ordering in shortcuts",
+      "impact": "Keeps responsive utility rules in the correct cascade order."
+    },
+    {
+      "repo": "keras-team/keras",
+      "number": 24665,
+      "kind": "pull",
+      "label": "Keras",
+      "headline": "Preserve target batches in partial-output training",
+      "impact": "Prevents a target row from being broadcast across a batch."
+    },
+    {
+      "repo": "keras-team/keras",
+      "number": 24623,
+      "kind": "issues",
+      "label": "Keras",
+      "headline": "Weight-decay exclusions lost after save/load",
+      "impact": "Reports a serialization gap that changes resumed training."
+    },
+    {
+      "repo": "pytorch/pytorch",
+      "number": 209400,
+      "kind": "issues",
+      "label": "PyTorch",
+      "headline": "Incorrect gradients in amin/amax reductions",
+      "impact": "Isolates gradient undercounting when include_self is false."
+    },
+    {
+      "repo": "fairlearn/fairlearn",
+      "number": 1813,
+      "kind": "issues",
+      "label": "Fairlearn",
+      "headline": "Zero-weight placeholders sampled in regression",
+      "impact": "Traces prediction errors to misaligned mixture weights."
+    },
+    {
+      "repo": "unocss/unocss",
+      "number": 5447,
+      "kind": "pull",
+      "label": "UnoCSS",
+      "headline": "Isolate dependency tracking between generators",
+      "impact": "Proposed generator-local tracking for Wind4 dependencies."
+    },
+    {
+      "repo": "deepinv/deepinv",
+      "number": 1497,
+      "kind": "pull",
+      "label": "DeepInverse",
+      "headline": "Synchronize paired HDF5 augmentation",
+      "impact": "Proposed RNG preservation across composed transforms."
+    }
+  ],
+  "tools": [
+    {
+      "category": "Languages",
+      "items": [
+        {
+          "slug": "python",
+          "name": "Python"
+        },
+        {
+          "slug": "typescript",
+          "name": "TypeScript"
+        },
+        {
+          "slug": "javascript",
+          "name": "JavaScript"
+        },
+        {
+          "slug": "html5",
+          "name": "HTML5"
+        },
+        {
+          "slug": "css3",
+          "name": "CSS3"
+        },
+        {
+          "slug": "bash",
+          "name": "Bash"
+        }
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        {
+          "slug": "react",
+          "name": "React"
+        },
+        {
+          "slug": "nextjs",
+          "name": "Next.js"
+        },
+        {
+          "slug": "astro",
+          "name": "Astro"
+        },
+        {
+          "slug": "vite",
+          "name": "Vite"
+        },
+        {
+          "slug": "tailwindcss",
+          "name": "Tailwind CSS"
+        }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        {
+          "slug": "nodejs",
+          "name": "Node.js"
+        },
+        {
+          "slug": "nestjs",
+          "name": "NestJS"
+        },
+        {
+          "slug": "express",
+          "name": "Express"
+        },
+        {
+          "slug": "fastapi",
+          "name": "FastAPI"
+        }
+      ]
+    },
+    {
+      "category": "Databases & ORM",
+      "items": [
+        {
+          "slug": "postgresql",
+          "name": "PostgreSQL"
+        },
+        {
+          "slug": "mongodb",
+          "name": "MongoDB"
+        },
+        {
+          "slug": "redis",
+          "name": "Redis"
+        },
+        {
+          "slug": "supabase",
+          "name": "Supabase"
+        },
+        {
+          "slug": "prisma",
+          "name": "Prisma"
+        }
+      ]
+    },
+    {
+      "category": "Data science & ML",
+      "items": [
+        {
+          "slug": "numpy",
+          "name": "NumPy"
+        },
+        {
+          "slug": "pandas",
+          "name": "pandas"
+        },
+        {
+          "slug": "scikitlearn",
+          "name": "scikit-learn"
+        },
+        {
+          "slug": "pytorch",
+          "name": "PyTorch"
+        },
+        {
+          "slug": "tensorflow",
+          "name": "TensorFlow"
+        },
+        {
+          "slug": "keras",
+          "name": "Keras"
+        },
+        {
+          "slug": "jupyter",
+          "name": "Jupyter"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure & delivery",
+      "items": [
+        {
+          "slug": "docker",
+          "name": "Docker"
+        },
+        {
+          "slug": "aws",
+          "name": "AWS"
+        },
+        {
+          "slug": "nginx",
+          "name": "NGINX"
+        },
+        {
+          "slug": "linux",
+          "name": "Linux"
+        },
+        {
+          "slug": "git",
+          "name": "Git"
+        },
+        {
+          "slug": "githubactions",
+          "name": "GitHub Actions"
+        }
+      ]
+    },
+    {
+      "category": "Testing & tooling",
+      "items": [
+        {
+          "slug": "playwright",
+          "name": "Playwright"
+        },
+        {
+          "slug": "jest",
+          "name": "Jest"
+        },
+        {
+          "slug": "vitest",
+          "name": "Vitest"
+        },
+        {
+          "slug": "postman",
+          "name": "Postman"
+        },
+        {
+          "slug": "npm",
+          "name": "npm"
+        },
+        {
+          "slug": "pnpm",
+          "name": "pnpm"
+        }
+      ]
+    }
+  ]
+}

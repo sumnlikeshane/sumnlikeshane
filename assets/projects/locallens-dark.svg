@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="140" viewBox="0 0 840 140" role="img" aria-labelledby="title desc">
+<title id="title">LocalLens</title><desc id="desc">A two-sided marketplace frontend for discovering gigs, applying and collaborating on content projects. Stack: React · TypeScript · Vite · Tailwind CSS</desc>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="840" height="140" rx="0" fill="#0D1117"/>
+<path d="M1 0 V125 Q1 139 15 139 H825 Q839 139 839 125 V0" stroke="#30363D" fill="none" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<path d="M24 0H816" fill="none" stroke="#30363D" stroke-width="1"/>
+<text x="24" y="33" font-size="24" fill="#58A6FF" font-weight="600" text-anchor="start">LocalLens</text>
+<text x="816" y="32" font-size="19" fill="#58A6FF" font-weight="400" text-anchor="end">↗</text>
+<text x="24" y="62" font-size="14" fill="#E6EDF3" font-weight="400" text-anchor="start">A two-sided marketplace frontend for discovering gigs, applying and collaborating on content projects.</text>
+<text x="24" y="102" font-size="12" fill="#8B949E" font-weight="400" text-anchor="start">React · TypeScript · Vite · Tailwind CSS</text>
+</g></svg>

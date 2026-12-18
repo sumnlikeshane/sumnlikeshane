@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="60" viewBox="0 0 420 60" role="img" aria-labelledby="title desc">
+<title id="title">02 / Selected projects</title><desc id="desc">02 / Selected projects</desc>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<path d="M15 1 H405 Q419 1 419 15 V60 H1 V15 Q1 1 15 1 Z" stroke="none" fill="#0D1117" stroke-width="0" stroke-linejoin="round" opacity="1"/>
+<path d="M1 60 V15 Q1 1 15 1 H405 Q419 1 419 15 V60" stroke="#30363D" fill="none" stroke-width="1" stroke-linejoin="round" opacity="1"/>
+<text x="24" y="32" font-size="11" fill="#3FB950" font-weight="600" text-anchor="start" letter-spacing="1.4">02 / SELECTED PROJECTS</text>
+</g></svg>

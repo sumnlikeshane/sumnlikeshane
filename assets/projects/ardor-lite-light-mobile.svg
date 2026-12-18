@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="166" viewBox="0 0 420 166" role="img" aria-labelledby="title desc">
+<title id="title">Ardor Lite</title><desc id="desc">A static publication connecting six Indian-equity investigations to experiments and recorded decisions. Stack: Astro · TypeScript · Python · Pagefind</desc>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="420" height="166" rx="0" fill="#FFFFFF"/>
+<path d="M1 0L1 166" stroke="#D0D7DE" stroke-width="1"/>
+<path d="M419 0L419 166" stroke="#D0D7DE" stroke-width="1"/>
+<path d="M24 0H396" fill="none" stroke="#D0D7DE" stroke-width="1"/>
+<text x="24" y="33" font-size="24" fill="#0969DA" font-weight="600" text-anchor="start">Ardor Lite</text>
+<text x="396" y="32" font-size="19" fill="#0969DA" font-weight="400" text-anchor="end">↗</text>
+<text x="24" y="62" font-size="14" fill="#1F2328" font-weight="400" text-anchor="start">A static publication connecting six Indian-</text>
+<text x="24" y="84" font-size="14" fill="#1F2328" font-weight="400" text-anchor="start">equity investigations to experiments and</text>
+<text x="24" y="106" font-size="14" fill="#1F2328" font-weight="400" text-anchor="start">recorded decisions.</text>
+<text x="24" y="146" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">Astro · TypeScript · Python · Pagefind</text>
+</g></svg>

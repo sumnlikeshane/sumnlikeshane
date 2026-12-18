@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312" role="img" aria-labelledby="title description">
-<title id="title">Contribution activity</title>
-<g font-family="Arial, Helvetica, sans-serif"><rect x="1" y="1" width="958" height="310" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
-<desc id="description">Awaiting the first workflow run.</desc>
-<text x="28" y="47" font-size="24" fill="#24292F" font-weight="700" text-anchor="start">Contribution activity</text>
-<text x="28" y="83" font-size="17" fill="#57606A" font-weight="400" text-anchor="start">Run the Update contribution card workflow to populate real data.</text>
-</g></svg>
