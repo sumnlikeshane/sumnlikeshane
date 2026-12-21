@@ -1,18 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="836" viewBox="0 0 420 836" role="img" aria-labelledby="title desc">
-<title id="title">Building in public — GitHub activity</title><desc id="desc">2025-12-21 to 2026-12-20. 159 calendar contributions. 119 public commit contributions; 4 upstream PRs opened; 1 upstream PRs merged; 4 public issues authored; 0 public PR review contributions; 23 public repositories with contributions.</desc>
+<title id="title">Building in public — GitHub activity</title><desc id="desc">2025-12-22 to 2026-12-21. 159 calendar contributions. 119 public commit contributions; 4 upstream PRs opened; 1 upstream PRs merged; 4 public issues authored; 0 public PR review contributions; 23 public repositories with contributions.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
 <rect x="1" y="1" width="418" height="834" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
 <text x="24" y="31" font-size="11" fill="#1A7F37" font-weight="600" text-anchor="start" letter-spacing="1.4">01 / BUILDING IN PUBLIC</text>
 <text x="24" y="78" font-size="40" fill="#1F2328" font-weight="600" text-anchor="start">159</text>
 <text x="116" y="60" font-size="16" fill="#1F2328" font-weight="500" text-anchor="start">calendar contributions</text>
 <text x="116" y="82" font-size="13" fill="#59636E" font-weight="400" text-anchor="start">Public GitHub activity</text>
-<text x="24" y="111" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">2025-12-21 — 2026-12-20 · UTC</text>
+<text x="24" y="111" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">2025-12-22 — 2026-12-21 · UTC</text>
 <path d="M24 132H396" fill="none" stroke="#D0D7DE" stroke-width="1"/>
 <text x="24" y="159" font-size="11" fill="#59636E" font-weight="600" text-anchor="start" letter-spacing="1">A YEAR OF ACTIVITY</text>
 <text x="60.0" y="184" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">Dec</text>
-<g><title>2025-12-21: 0 contributions</title>
-<rect x="60.0" y="198" width="9.44" height="11" rx="2" fill="#EBEDF0"/>
-</g>
 <g><title>2025-12-22: 0 contributions</title>
 <rect x="60.0" y="212" width="9.44" height="11" rx="2" fill="#EBEDF0"/>
 </g>
@@ -1121,6 +1118,9 @@
 <g><title>2026-12-20: 0 contributions</title>
 <rect x="383.08" y="344" width="9.92" height="11" rx="2" fill="#EBEDF0"/>
 </g>
+<g><title>2026-12-21: 0 contributions</title>
+<rect x="383.08" y="358" width="9.92" height="11" rx="2" fill="#EBEDF0"/>
+</g>
 <text x="24" y="367" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Mon</text>
 <text x="24" y="395" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Wed</text>
 <text x="24" y="423" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Fri</text>
@@ -1155,5 +1155,5 @@
 <rect x="312" y="458" width="10" height="10" rx="2" fill="#30A14E"/>
 <rect x="326" y="458" width="10" height="10" rx="2" fill="#216E39"/>
 <text x="346" y="467" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">More</text>
-<text x="24" y="818" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Updated 2026-12-20 10:06:02 UTC</text>
+<text x="24" y="818" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Updated 2026-12-21 11:45:57 UTC</text>
 </g></svg>
