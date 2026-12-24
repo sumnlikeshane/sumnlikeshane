@@ -22,7 +22,7 @@ I love exploring the internals of machine learning systems and contributing to o
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/analytics/activity-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/analytics/activity-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/analytics/activity-dark.svg">
-  <img src="assets/analytics/activity-light.svg" alt="01 / Building in public. Public GitHub activity, 2025-12-24 to 2026-12-23: 159 calendar contributions, 119 public commit contributions, 4 upstream PRs opened, 1 upstream PRs merged, 4 public issues, 0 PR reviews, 23 public repositories with activity." width="100%" align="top">
+  <img src="assets/analytics/activity-light.svg" alt="01 / Building in public. Public GitHub activity, 2025-12-25 to 2026-12-24: 159 calendar contributions, 119 public commit contributions, 4 upstream PRs opened, 1 upstream PRs merged, 4 public issues, 0 PR reviews, 23 public repositories with activity." width="100%" align="top">
 </picture>
 </p>
 
