@@ -1,18 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="836" viewBox="0 0 420 836" role="img" aria-labelledby="title desc">
-<title id="title">Building in public — GitHub activity</title><desc id="desc">2025-12-31 to 2026-12-30. 162 calendar contributions. 119 public commit contributions; 4 upstream PRs opened; 1 upstream PRs merged; 7 public issues authored; 0 public PR review contributions; 25 public repositories with contributions.</desc>
+<title id="title">Building in public — GitHub activity</title><desc id="desc">2026-01-01 to 2026-12-31. 162 calendar contributions. 119 public commit contributions; 4 upstream PRs opened; 1 upstream PRs merged; 7 public issues authored; 0 public PR review contributions; 25 public repositories with contributions.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
 <rect x="1" y="1" width="418" height="834" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
 <text x="24" y="31" font-size="11" fill="#1A7F37" font-weight="600" text-anchor="start" letter-spacing="1.4">01 / BUILDING IN PUBLIC</text>
 <text x="24" y="78" font-size="40" fill="#1F2328" font-weight="600" text-anchor="start">162</text>
 <text x="116" y="60" font-size="16" fill="#1F2328" font-weight="500" text-anchor="start">calendar contributions</text>
 <text x="116" y="82" font-size="13" fill="#59636E" font-weight="400" text-anchor="start">Public GitHub activity</text>
-<text x="24" y="111" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">2025-12-31 — 2026-12-30 · UTC</text>
+<text x="24" y="111" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">2026-01-01 — 2026-12-31 · UTC</text>
 <path d="M24 132H396" fill="none" stroke="#D0D7DE" stroke-width="1"/>
 <text x="24" y="159" font-size="11" fill="#59636E" font-weight="600" text-anchor="start" letter-spacing="1">A YEAR OF ACTIVITY</text>
-<text x="60.0" y="184" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">Dec</text>
-<g><title>2025-12-31: 0 contributions</title>
-<rect x="60.0" y="240" width="9.44" height="11" rx="2" fill="#EBEDF0"/>
-</g>
+<text x="60.0" y="184" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">Jan</text>
 <g><title>2026-01-01: 0 contributions</title>
 <rect x="60.0" y="254" width="9.44" height="11" rx="2" fill="#EBEDF0"/>
 </g>
@@ -64,7 +61,6 @@
 <g><title>2026-01-17: 0 contributions</title>
 <rect x="84.89" y="282" width="9.44" height="11" rx="2" fill="#EBEDF0"/>
 </g>
-<text x="97.33333333333334" y="184" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">Jan</text>
 <g><title>2026-01-18: 0 contributions</title>
 <rect x="97.33" y="198" width="9.44" height="11" rx="2" fill="#EBEDF0"/>
 </g>
@@ -107,6 +103,7 @@
 <g><title>2026-01-31: 2 contributions</title>
 <rect x="109.78" y="282" width="9.44" height="11" rx="2" fill="#9BE9A8"/>
 </g>
+<text x="122.22222222222223" y="184" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">Feb</text>
 <g><title>2026-02-01: 0 contributions</title>
 <rect x="122.22" y="198" width="9.44" height="11" rx="2" fill="#EBEDF0"/>
 </g>
@@ -128,7 +125,6 @@
 <g><title>2026-02-07: 0 contributions</title>
 <rect x="122.22" y="282" width="9.44" height="11" rx="2" fill="#EBEDF0"/>
 </g>
-<text x="134.66666666666669" y="184" font-size="12" fill="#59636E" font-weight="400" text-anchor="start">Feb</text>
 <g><title>2026-02-08: 0 contributions</title>
 <rect x="134.67" y="198" width="9.44" height="11" rx="2" fill="#EBEDF0"/>
 </g>
@@ -1120,6 +1116,9 @@
 <g><title>2026-12-30: 0 contributions</title>
 <rect x="383.08" y="386" width="9.92" height="11" rx="2" fill="#EBEDF0"/>
 </g>
+<g><title>2026-12-31: 0 contributions</title>
+<rect x="383.08" y="400" width="9.92" height="11" rx="2" fill="#EBEDF0"/>
+</g>
 <text x="24" y="367" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Mon</text>
 <text x="24" y="395" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Wed</text>
 <text x="24" y="423" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Fri</text>
@@ -1154,5 +1153,5 @@
 <rect x="312" y="458" width="10" height="10" rx="2" fill="#30A14E"/>
 <rect x="326" y="458" width="10" height="10" rx="2" fill="#216E39"/>
 <text x="346" y="467" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">More</text>
-<text x="24" y="818" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Updated 2026-12-30 11:50:18 UTC</text>
+<text x="24" y="818" font-size="11" fill="#59636E" font-weight="400" text-anchor="start">Updated 2026-12-31 12:16:06 UTC</text>
 </g></svg>
