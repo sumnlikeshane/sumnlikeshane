@@ -1,32 +1,27 @@
 {
   "schema_version": 1,
   "login": "sumnlikeshane",
-  "updated_at": "2026-12-31T12:16:06Z",
+  "updated_at": "2027-01-01T12:45:01Z",
   "period": {
-    "from": "2026-01-01",
-    "to": "2026-12-31",
+    "from": "2026-01-02",
+    "to": "2027-01-01",
     "days": 365
   },
   "visibility": "API calendar with anonymous public total reconciliation; public-only contribution categories and merge search.",
-  "anonymous_calendar_total": 162,
+  "anonymous_calendar_total": 153,
   "metrics": {
-    "commits": 119,
+    "commits": 114,
     "prs_opened": 4,
-    "all_public_prs_opened": 19,
+    "all_public_prs_opened": 15,
     "personal_prs_opened": 11,
-    "collaborative_prs_opened": 4,
+    "collaborative_prs_opened": 0,
     "issues": 7,
     "reviews": 0,
     "prs_merged": 1,
-    "repositories": 25,
-    "contributions": 162
+    "repositories": 24,
+    "contributions": 153
   },
   "calendar": [
-    {
-      "date": "2026-01-01",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2026-01-02",
       "count": 0,
@@ -584,8 +579,8 @@
     },
     {
       "date": "2026-04-23",
-      "count": 1,
-      "level": "FIRST_QUARTILE"
+      "count": 0,
+      "level": "NONE"
     },
     {
       "date": "2026-04-24",
@@ -599,8 +594,8 @@
     },
     {
       "date": "2026-04-26",
-      "count": 2,
-      "level": "FIRST_QUARTILE"
+      "count": 0,
+      "level": "NONE"
     },
     {
       "date": "2026-04-27",
@@ -609,13 +604,13 @@
     },
     {
       "date": "2026-04-28",
-      "count": 4,
-      "level": "FIRST_QUARTILE"
+      "count": 0,
+      "level": "NONE"
     },
     {
       "date": "2026-04-29",
-      "count": 6,
-      "level": "SECOND_QUARTILE"
+      "count": 4,
+      "level": "FIRST_QUARTILE"
     },
     {
       "date": "2026-04-30",
@@ -1846,6 +1841,11 @@
       "date": "2026-12-31",
       "count": 0,
       "level": "NONE"
+    },
+    {
+      "date": "2027-01-01",
+      "count": 0,
+      "level": "NONE"
     }
   ],
   "upstream": [
@@ -1951,6 +1951,6 @@
   "sources": {
     "calendar": "GitHub GraphQL contributionCalendar; total reconciled against anonymous native profile",
     "categories": "GitHub GraphQL ContributionsCollection, filtered to public repositories",
-    "merged": "is:pr author:sumnlikeshane is:public is:merged merged:2026-01-01..2026-12-31 repo:deepinv/deepinv repo:fairlearn/fairlearn repo:keras-team/keras repo:pytorch/pytorch repo:unocss/unocss"
+    "merged": "is:pr author:sumnlikeshane is:public is:merged merged:2026-01-02..2027-01-01 repo:deepinv/deepinv repo:fairlearn/fairlearn repo:keras-team/keras repo:pytorch/pytorch repo:unocss/unocss"
   }
 }
